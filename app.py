@@ -615,6 +615,9 @@ button.theme-toggle {
 .dark .duration-pill .dur-value { color: #e6f2fb; }
 .dark .dur-feedback { color: #cae9ff; }
 .dark .takeaway { background: #123246; border-color: #5fa8d3; color: #e6f2fb; }
+.dark .chip-block.strengths .chip-label { color: #7fd0c8; }
+.dark .chip-block.gaps .chip-label { color: #9cc4de; }
+.dark .improve-title { color: #7cc0e6; }
 """
 
 
