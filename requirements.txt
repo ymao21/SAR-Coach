@@ -1,0 +1,6 @@
+gradio>=5.0,<6
+langgraph>=0.2,<0.3
+openai>=1.40,<3.0
+mlx-whisper>=0.4,<1.0
+python-dotenv>=1.0,<2.0
+pydantic>=2.6,<3.0
